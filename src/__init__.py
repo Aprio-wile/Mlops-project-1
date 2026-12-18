@@ -17,5 +17,5 @@ logging.basicConfig(
     ]
 )
 
-# Export the logger so that 'from src import logger' works across the codebase
+# Export the logger so that 'from src import logging' works across the codebase
 logging = logging.getLogger("placement_prediction")
